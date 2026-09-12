@@ -291,6 +291,15 @@
                                             </div> <!-- end of button group -->
                                             <div class="grid">
                                                 <div class="element-item devops">
+                                                        <a class="popup-with-move-anim" href="#project-8"><div class="element-item-overlay"><span>AWS Multi-Region, ISO 27001/GDPR-Aligned SaaS Platform (Terraform + EKS)</span></div><img src="img/aws-logo.png" style="background:#fff"alt="alternative"></a>
+                                                    </div>
+                                                <div class="element-item devops">
+                                                        <a class="popup-with-move-anim" href="#project-9"><div class="element-item-overlay"><span>Real-Time Event Ingestion & AI Pipeline (Kafka, Flink, ClickHouse, GPU Inference)</span></div><img src="img/clickhouse.png" style="background:#fff"alt="alternative"></a>
+                                                    </div>
+                                                <div class="element-item devops">
+                                                        <a class="popup-with-move-anim" href="#project-10"><div class="element-item-overlay"><span>Multi-Tenant B2B SaaS Infrastructure on AWS/EKS</span></div><img src="img/postgres-logo.jpg" style="background:#fff"alt="alternative"></a>
+                                                    </div>
+                                                <div class="element-item devops">
                                                         <a class="popup-with-move-anim" href="#project-7"><div class="element-item-overlay"><span>FastAPI on k3s (in Docker) with Helm, Prometheus, and Grafana</span></div><img src="img/kubernetes-logo.jpg" style="background:#fff"alt="alternative"></a>
                                                     </div>
                         <div class="element-item devops">
@@ -445,6 +454,60 @@
 
                     </p>
                 <a class="btn-solid-reg" href="https://github.com/k-tsiakas/k3s-in-docker" target="_blank" rel="noopener noreferrer">View Repo</a> <a class="btn-outline-reg mfp-close as-button" href="#projects">BACK</a>
+            </div> <!-- end of col -->
+        </div> <!-- end of row -->
+    </div> <!-- end of lightbox-basic -->
+    <!-- end of lightbox -->
+
+    <!-- Lightbox -->
+    <div id="project-8" class="lightbox-basic zoom-anim-dialog mfp-hide">
+        <div class="row">
+            <button title="Close (Esc)" type="button" class="mfp-close x-button">×</button>
+            <div class="col-lg-8">
+                <img class="img-fluid" src="img/aws-logo.png" alt="alternative">
+                <img class="img-fluid" src="img/kubernetes-logo.jpg" alt="alternative">
+            </div> <!-- end of col -->
+            <div class="col-lg-4">
+                <h3>AWS Multi-Region, ISO 27001/GDPR-Aligned SaaS Platform (Terraform + EKS)</h3>
+                <p class="p-project"> A multi-account, multi-region AWS platform for a regulated B2B FinTech workload, targeting <b>99.99% availability</b> with automated failover between eu-central-1 and eu-west-1. Provisions AWS Organizations (6 accounts), Transit Gateway networking, Amazon EKS with Karpenter, Aurora Global Database (PostgreSQL) and ElastiCache Global Datastore, and centralized security (GuardDuty, Security Hub, Config, KMS), with app delivery via GitHub Actions and Helm.
+                    </p>
+                <a class="btn-solid-reg" href="https://github.com/k-tsiakas/saas-platform" target="_blank" rel="noopener noreferrer">View Repo</a> <a class="btn-outline-reg mfp-close as-button" href="#projects">BACK</a>
+            </div> <!-- end of col -->
+        </div> <!-- end of row -->
+    </div> <!-- end of lightbox-basic -->
+    <!-- end of lightbox -->
+
+    <!-- Lightbox -->
+    <div id="project-9" class="lightbox-basic zoom-anim-dialog mfp-hide">
+        <div class="row">
+            <button title="Close (Esc)" type="button" class="mfp-close x-button">×</button>
+            <div class="col-lg-8">
+                <img class="img-fluid" src="img/clickhouse.png" alt="alternative">
+                <img class="img-fluid" src="img/kubernetes-logo.jpg" alt="alternative">
+            </div> <!-- end of col -->
+            <div class="col-lg-4">
+                <h3>Real-Time Event Ingestion & AI Pipeline</h3>
+                <p class="p-project"> An AWS/Terraform/Kubernetes pipeline where webhook and IoT events are validated, buffered through <b>Kafka</b>, processed by <b>Flink</b>, and served to dashboards from <b>ClickHouse</b> in sub-seconds, with a GPU-backed Triton inference service and the raw stream archived to S3 for offline model retraining.
+                    </p>
+                <a class="btn-solid-reg" href="https://github.com/k-tsiakas/real-time-events-into-ai-pipeline" target="_blank" rel="noopener noreferrer">View Repo</a> <a class="btn-outline-reg mfp-close as-button" href="#projects">BACK</a>
+            </div> <!-- end of col -->
+        </div> <!-- end of row -->
+    </div> <!-- end of lightbox-basic -->
+    <!-- end of lightbox -->
+
+    <!-- Lightbox -->
+    <div id="project-10" class="lightbox-basic zoom-anim-dialog mfp-hide">
+        <div class="row">
+            <button title="Close (Esc)" type="button" class="mfp-close x-button">×</button>
+            <div class="col-lg-8">
+                <img class="img-fluid" src="img/postgres-logo.jpg" alt="alternative">
+                <img class="img-fluid" src="img/kubernetes-logo.jpg" alt="alternative">
+            </div> <!-- end of col -->
+            <div class="col-lg-4">
+                <h3>Multi-Tenant B2B SaaS Infrastructure on AWS/EKS</h3>
+                <p class="p-project"> Staging and production infrastructure for a multi-tenant B2B SaaS (<b>FastAPI</b>, <b>Next.js</b>, Celery, Postgres, Redis, S3, GPU-backed LLM inference), provisioned with Terraform and deployed to EKS via reusable Helm charts, with GitHub Actions CI/CD gated by a manual production promotion step.
+                    </p>
+                <a class="btn-solid-reg" href="https://github.com/k-tsiakas/b2b-saas" target="_blank" rel="noopener noreferrer">View Repo</a> <a class="btn-outline-reg mfp-close as-button" href="#projects">BACK</a>
             </div> <!-- end of col -->
         </div> <!-- end of row -->
     </div> <!-- end of lightbox-basic -->
